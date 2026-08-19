@@ -1,0 +1,12 @@
+CREATE DATABASE IF NOT EXISTS LOGIN_ALEK;
+
+USE LOGIN_ALEK;
+
+CREATE TABLE IF NOT EXISTS login_alek (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(50) NOT NULL,
+    password VARCHAR(255) NOT NULL
+);
+
+INSERT INTO login_alek (username, password)
+VALUES ('alek', '12345');
